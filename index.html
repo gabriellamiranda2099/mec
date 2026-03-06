@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Like a Prayer</title>
+    <style>
+        body {
+            font-family: ariel, sans-serif;
+            background-color: #1a1a2e;
+            color: #eee;
+            text-align: center;
+            padding: 30px;
+
+        }
+        h1 {
+            font-size: 2em;
+            color: #39d353;
+            margin-bottom:8px;
+        }
+        .pergunta {
+            background: #16213e;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 16px auto;
+            max-width: 500px;
+ 
+        }
+        button {
+            background: #39d353;
+            color: #000;
+            border:none;
+            padding: 10px 24px;
+            border-radius: 8px;
+            font-size: 1em;
+            font-weight: bold;
+            cursor: pointer;
+            margin: 6px;
+        
+        }
+    </style>
+</head>
+<body>
+    
+
+<h1>🎮Jogo de Perguntas</h1>
+<p>Responda as perguntas</p>
+
+<div id="jogo">
+<div class="pergunta">
+    <p>1. A tag < p> precisa ser fechada com < /p>? </p>
+    <button onclick="responder(1, true)">Verdadeiro</button>
+    <button onclick="responder(1, false)">Falso</button> 
+<p id=""feedback></p>
+
+</div>
+<div class="pergunta"></div>
+<p>2.Css serve para definir a estrutura da página?</p>
+<button onclick="responder(2, true)">Verdadeiro</button>
+<button onclick="responer(2, false)">Falso</button>
+<p id="feedback2"></p>
+
+</div>
+<div>
+    <div class="pergunta"></div>
+    <p>3. JavaScript é uma linguagem de programação?</p>
+    <button onclick="responder(3, true)">Verdadeiro</button>
+    <button onclick="responer(3, false)">Falso</button>
+    <p id="feedback3"></p>
+
+    <button onclick="verResultado()">Ver minha pontuação</button>
+<p id="resultado"></p>
+</div>
+</body>
+</html>
